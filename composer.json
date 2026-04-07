@@ -1,0 +1,23 @@
+{
+    "name": "dreamega/ico-encoder",
+    "description": "Generate multi-size ICO favicon files from PNG images",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://dreamega.ai",
+    "keywords": ["ico", "favicon", "image", "encoder"],
+    "authors": [
+        {
+            "name": "Dreamega",
+            "email": "dev@dreamega.ai",
+            "homepage": "https://dreamega.ai"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Dreamega\\IcoEncoder\\": "src/"
+        }
+    }
+}
